@@ -2,6 +2,8 @@
 
 A growing library of reusable Agent Skills for producing stylized narrative videos with Remotion and 3D tools. Each style lives in its own folder so new styles can be added without changing existing ones.
 
+Style selector: [rss-style](skills/rss-style/SKILL.md) routes by visual reference and medium, not story subject alone. It helps distinguish blocky 3D worlds from outlined characters composited into dimensional environments.
+
 ## Styles
 
 ### Style 1: Roblox story shorts

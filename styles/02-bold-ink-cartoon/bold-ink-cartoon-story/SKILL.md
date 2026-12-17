@@ -1,64 +1,78 @@
 ---
 name: bold-ink-cartoon-story
-description: Use when creating vertical illustrated story videos with bold outlined cartoon characters, highly readable facial acting, pose-based animation, layered detailed backgrounds, and graphic captions or callouts in Remotion.
+description: Use when creating vertical narrative videos with bold outlined illustrated characters composited into dimensional, richly detailed environments, expressive pose-based animation, and punchy editorial graphics in Remotion.
 ---
 
 # Bold Ink Cartoon Story Animation
 
 ## Overview
 
-Create illustrated narrative shorts with expressive, boldly outlined cartoon characters, clear pose-based animation, and thoughtfully designed environments. This is a visual language, not a setting or genre: it works for workplace comedy, fantasy, mystery, romance, adventure, science fiction, everyday life, explainers, and other stories. Choose the world, characters, props, and graphic overlays from the user's story.
+This style is defined by its **visual medium and compositing**, not by a workplace setting or any particular plot: expressive 2D illustrated characters with bold dark contours are staged inside detailed, perspective-rich environments with convincing depth, light, materials, and props. The analyzed Stickora reference uses an industrial setting, but this visual treatment can support any story world: city, home, forest, fantasy, underwater, space, historical settings, and more.
 
-Use vector/illustration layers, 2D rigs, cutout animation, or a 2.5D/Three.js hybrid as appropriate. Remotion controls frame timing, camera moves, captions, overlays, audio, and final edit. Three.js is optional. The repository includes an original multiscene sample at [assets/style-sample.svg](assets/style-sample.svg); it demonstrates the graphic language across unrelated settings and is not an image from the reference video.
+Use layered vector/illustration characters over authored Three.js/R3F sets, painted dimensional backgrounds, or a hybrid. Remotion controls timing, camera reframing, captions, overlays, audio, and final edit. The included [original sample art](assets/style-sample.svg) explores the character language across different settings; use the reference-fidelity checklist below for background rendering and shot quality.
 
-The analyzed reference is a 70.37-second, 1080×1920 video at approximately 29.97 fps. It uses simplified round-headed characters with strong dark outlines, highly legible facial reactions, and detailed, perspective-rich environments. Its black rounded top labels use italic white text with yellow emphasis, and short reaction words punctuate the action. Those labels and its workplace setting are optional examples, not mandatory ingredients.
+The reference video is about 70.37 seconds, 1080×1920, approximately 29.97 fps, H.264/AAC. Its key visual signature is not simply “cartoon”: simplified inked characters sit within a much more dimensional, detailed 3D-like set. The edit combines varied shot sizes, readable facial reactions, specific set props, perspective, shadows, and compact editorial labels.
 
 ## When to Use
 
-- A user asks for an outlined cartoon, cutout-animation, or graphic 2D story short.
-- The desired image mixes readable, simplified characters with richly staged backgrounds.
-- A story benefits from expressive reaction poses, quick holds, callouts, or concise graphic labels.
+- A user supplies the Stickora video or asks to match its illustrated-character/dimensional-set visual language.
+- A user asks for a vertical cartoon story with bold outlines, facial acting, and cinematic environments.
+- A story needs expressive drawn characters while its location should feel spatial, lived-in, and visually rich.
+
+## Reference Visual Signature
+
+| Layer | Match this visual property | Keep flexible |
+|---|---|---|
+| Character | Clearly illustrated 2D/cutout appearance, strong dark outline, simplified graphic face and limbs, distinct clothing/color silhouette | Character shape, age, outfit, species, palette, and acting style |
+| Environment | Dimensional, perspective-rich authored set with depth, lighting, shadows, material response, signage, and many story-relevant props | The actual location, architecture, era, weather, and subject matter |
+| Composition | Mix wide geography shots, medium interaction shots, close reaction shots, and inserts of important props | Exact shot order and camera angles |
+| Acting | Specific expression and pose changes; reaction holds and motivated gestures | The emotion and performance required by the story |
+| Graphics | Compact dark rounded top label with bold italic white text and one yellow emphasis; short high-contrast reaction words | Copy, accent color, position, and whether the story needs labels at all |
+
+**Setting can change; visual medium should remain consistent.** For a jungle story, create a layered, dimensional jungle set, not an office and not a flat green backdrop. For a space story, use a perspective-rich spacecraft with panels, depth, light pools, and props. Preserve the illustrated character against the dimensional world unless the user asks for a different rendering treatment.
 
 ## Production Workflow
 
-1. **Read the brief and assets.** Identify story, narration, characters, setting, visual references, audio, runtime, and aspect ratio. Preserve the project structure. Pick 2D art, layered 2.5D, Three.js/R3F, or a hybrid based on the desired look and assets.
-2. **Map story beats.** Plan hook, setup, changes/escalation, reveal or emotional turn, and payoff. Mystery stories may use guesses and clues; other genres should use the beat pattern appropriate to their plot. For each shot, record the line, character intention, visible action, environment, framing, timing, and optional graphic cue.
-3. **Set frame format.** Use 1080×1920 and 30 fps by default, or match the supplied source when frame-accurate sync matters. Derive runtime from the story and narration, not the reference length.
-4. **Create a character sheet before full animation.** Define silhouette, outline width, proportions, palette, clothing, and face controls. Provide brows, eyelids, pupils/gaze, mouth shapes, and any signature marks as separable layers when possible. Make clear poses for the emotions the script needs; supporting characters should have distinct shapes and reaction patterns.
-5. **Design the setting from the story.** Choose specific environmental forms, props, light, and color for the actual location: a village, spaceship, forest, classroom, city, fantasy hall, workshop, or any other world. Build visual depth with foreground, midground, background, perspective, overlap, material variation, shadows, and atmospheric separation. Add details that explain how the place works and support the action. Never default to an office or factory unless the brief calls for one.
-6. **Block shots with readable silhouettes.** Stage the focal character and important prop first. Reserve enough clean space for faces, clue/action, and any text. Keep the frame portrait-aware from the first composition pass. Vary wide, medium, and close views to make the setting and reactions legible.
-7. **Animate the performance.** Lead with eye direction, then head/body response. For each important beat, use anticipation, a decisive pose/action, a readable reaction hold, and settle. Animate brows, eyelids, mouth, head angle, torso lean, shoulders, hands, and prop follow-through as needed. Add blink/breathing idles only during holds and vary them with the character's state. Use squash/stretch only when it fits the design.
-8. **Make every frame deterministic.** Derive transforms, face poses, props, and camera from the current Remotion frame. For Three.js, set the complete state from frame/time instead of accumulating uncontrolled real-time simulation. Avoid wall-clock time, unseeded randomness, and physics that depends on render history.
-9. **Edit and add graphic language selectively.** Use Remotion `<Sequence>` for shot timing. Add labels, reaction words, clue marks, arrows, impact shapes, or transitions only when they clarify the story or match the brief. A dark pill with italic white text and a yellow accent is one available treatment, not a fixed template. Keep dialogue/narration subtitles distinct from labels and callouts.
-10. **Add audio and captions.** Keep narration intelligible. Use supplied word timestamps for word-level captions; otherwise use concise phrase cues and mark inferred timing approximate. Add a restrained sound vocabulary for meaningful actions, reactions, or transitions. Keep music below speech and fade audio cleanly.
-11. **Review at phone size.** Scrub the hook, every major action and reaction, shot changes, captions, emotional turn, and ending. Confirm faces and story-critical props read at small size, backgrounds are detailed without competing with the character, text fits safe areas, and the scene's style remains coherent across cuts.
+1. **Inspect the reference and project.** Identify aspect ratio, frame rate, shot rhythm, character treatment, environment treatment, captions/labels, narration, and existing assets. Preserve project structure. If a reference video is supplied, derive the visual signature from it rather than guessing from the story subject.
+2. **Plan the story.** Map hook, setup, escalation or discoveries, emotional turn/reveal, and payoff. Mystery stories may use guesses and clues; use a suitable structure for other genres. For every shot, record the line, character intention, visible action, setting, focal prop, framing, and duration.
+3. **Lock the output format.** Use 1080×1920 at 30 fps by default, or match the source rate for frame-accurate sync. Derive duration from the narration. Keep faces and important action clear of caption safe areas.
+4. **Create a short proof-of-style before the full video.** Build one representative 3–5 second shot containing a character reaction, dimensional environment, a camera change or reframing, and one optional label. Review it at full portrait size and compare it with reference frames. Fix style mismatch before multiplying shots.
+5. **Design the character layer.** Make a model sheet with silhouette, outline weight, palette, clothing, and separate controls/layers for brows, eyelids, pupils/gaze, and mouth. Give each character a distinct readable profile. Define the expressions needed by the script before animating.
+6. **Build a dimensional setting from the story.** Select the appropriate world; do not default to an office/factory. Establish foreground, midground, background, perspective, and occlusion. Add location-specific architecture, furniture/terrain, props, signage, surface variation, practical lights, cast/contact shadows, and atmosphere. Arrange details to lead the eye toward the character and action.
+7. **Composite the two visual layers intentionally.** Keep character contours crisp and graphic. Give the environment coherent volume, perspective, lighting, and material cues. Match color temperature, shadow direction, and contact points so the character belongs in the space. If using a fully drawn background, render it with enough dimensional perspective and authored detail to preserve this contrast.
+8. **Stage varied shots.** Use establishing views to explain the space, medium views for interaction, close-ups for reactions, and inserts for evidence/props. Do not hold the same centered medium shot for most of the short. Every cut should add a new view, action, clue, or emotional beat.
+9. **Animate readable acting.** Lead with gaze, then head/body response. Use anticipation, decisive action, a held reaction, and settle. Change brows, eyelids, mouth, head angle, torso lean, shoulders, and hands as motivated by the line. Add overlapping follow-through and subtle idle movement only where appropriate; avoid a permanent smile or repeated bob loop.
+10. **Make every frame deterministic.** Derive transforms, face poses, props, and camera from the current Remotion frame. For Three.js, set the full state from frame/time rather than accumulating uncontrolled real-time simulation. Avoid wall-clock time, unseeded randomness, and physics dependent on render history.
+11. **Edit graphics and captions.** Use Remotion `<Sequence>` for shot timing. For a close match, use a compact dark top pill with italic white text and a yellow highlighted word; use separate short emphatic words near the acting when helpful. Keep narration captions distinct and readable. Do not copy the reference's exact copy or branding.
+12. **Mix and review.** Keep narration clear, music below speech, and effects selective. Review the proof shot, each scene change, important reaction, clue/prop insert, reveal, text-safe areas, and final frame at phone size. Check that the background has real visual depth and that the outlined character stays the focal subject.
 
 ## Division of Responsibilities
 
 | Need | Use |
 |---|---|
-| Character drawings and expression poses | Layered vector/illustration art, shape layers, or a 2D rig |
-| Environments and props | Painted/vector layers, textured geometry, or authored Three.js/R3F scenes |
-| 2D depth and parallax | Separate foreground, character, prop, and background layers |
-| Timeline, shot changes, and camera reframing | Remotion composition, `<Sequence>`, and frame-driven transforms |
-| Captions and optional labels/callouts | React/Remotion overlays, separated by purpose |
-| Narration, music, and effects | Remotion audio components and frame-based volume/fades |
+| Character drawings and face poses | Layered vector/illustration art, cutout parts, or a 2D rig |
+| Dimensional setting and props | Three.js/R3F scene, painted perspective background, or authored hybrid |
+| Depth between character/set layers | Separate character, foreground prop, midground, and background layers |
+| Timeline, edits, and reframing | Remotion composition, `<Sequence>`, and frame-driven transforms |
+| Captions and editorial overlays | React/Remotion overlays, separated by purpose |
+| Narration, music, and effects | Remotion audio components with frame-based volume/fades |
 | Preview and final render | Remotion Studio/CLI |
 
-Choose the simplest representation that delivers the requested art direction. A 2D character can live in a 3D environment; a detailed painted background may be better than a modeled set.
+Use the simplest representation that meets the art direction. A drawn character can be composited into a 3D scene; a hand-painted background can replace 3D if it still carries perspective, depth, and location detail. Three.js is an option for the environment, not a requirement for the whole production.
 
-## Visual Style Guide
+## Reference Fidelity Check
 
-| Element | Treatment |
-|---|---|
-| Characters | Simple, recognizable silhouettes; bold controlled outlines; a consistent palette; separable facial features |
-| Expression | Brows, gaze, eyelids, mouth, head angle, and held reaction poses carry emotion |
-| Animation | Pose-driven, graphic timing with anticipation, clear action, reaction, and settle |
-| Environments | Setting-specific design with perspective, layered depth, useful props, and authored detail |
-| Composition | Portrait-first staging; face and key action stay readable; text has a safe zone |
-| Color | Cohesive character/environment palette with contrast reserved for the focal action |
-| Graphic accents | Optional labels, clue marks, reaction text, and impacts chosen for the story |
-| Story | Any genre or setting; use only the narrative structure appropriate to the brief |
+Score each dimension from 0 to 2 after the first proof shot: **0** absent, **1** present but weak, **2** clearly readable.
+
+| Dimension | 0 | 1 | 2 |
+|---|---|---|---|
+| Character rendering | Generic voxel or flat icon | Some outline/face character | Crisp illustrated character with consistent bold contour and readable face |
+| Environment | Flat stripe/polygon backdrop | Some perspective, few props | Layered dimensional set with perspective, authored details, lighting, and shadows |
+| Acting | Same idle/face throughout | Small changes with weak holds | Clear expression/pose changes with anticipation and reaction holds |
+| Shot language | One repeated composition | Some reframing | Establishing, interaction, reaction, and prop/detail views support the story |
+| Graphics | Missing/conflicting text | Labels/captions exist but feel generic | Compact editorial labels and separate readable dialogue/caption layers |
+
+For a Stickora-like result, revise if either **Character rendering** or **Environment** scores 0, or if the total is below 7/10. The sample videos reviewed so far show why this gate matters: a flat infographic background and a voxel world can both have labels and narration yet still miss the reference's illustrated-character/dimensional-set combination.
 
 ## Deterministic Motion Pattern
 
@@ -78,20 +92,21 @@ const browLift = interpolate(frame, [5, 10, 20], [0, 0.7, 0.2], {
 });
 ```
 
-Map these values to the chosen 2D rig, SVG layers, or 3D character controls. Confirm hooks and renderer APIs against the installed Remotion version before implementation.
+Map values to the chosen 2D rig, SVG layers, or 3D controls. Confirm hooks and renderer APIs against the installed Remotion version before implementation.
 
 ## Common Mistakes
 
-- Constraining the style to a particular setting or plot. This skill is for the illustration and animation language; let the user's story choose the world.
-- Using one neutral face or permanent smile through the whole story. Build and animate the expressions the script needs.
-- Moving only the mouth. Include gaze, brows, head angle, torso, hands, and reaction holds where appropriate.
-- Placing flat cartoon characters over a blank generic background. Give the setting perspective, layered depth, specific props, and authored detail.
-- Filling every surface uniformly. Preserve focal hierarchy and readability on a phone.
-- Making highly realistic backgrounds clash with the characters' outline, palette, light, and shadow style. Align the rendering treatments across layers.
-- Repeating labels and subtitles with the same text or visual role. Use graphic overlays only when they clarify or punctuate.
-- Using constant camera motion, repeated bobbing, or sound hits on every cut. Reserve emphasis for meaningful changes.
+- Treating the style as “any cartoon setting.” It is setting-agnostic but retains a specific 2D-character/dimensional-environment visual contrast.
+- Replacing the drawn characters with voxel/Roblox characters when matching this reference.
+- Using a flat striped background, a few floating polygons, or generic boxes instead of a spatially designed set.
+- Using an elaborate environment whose lighting, perspective, or line treatment clashes with the character layer.
+- Repeating the same centered pose and camera for most of the video. Vary shot size and show motivated changes.
+- Using one neutral face or permanent smile; animate gaze, brows, mouth, body pose, and held reactions.
+- Filling every surface uniformly. Keep detail concentrated around the story action and preserve visual hierarchy.
+- Making captions tiny, placing all text in one band, or repeating the same line in labels and subtitles.
+- Using constant camera motion, repeated bobbing, or sound hits on every cut. Reserve emphasis for story changes.
 - Making frame state depend on real time or prior renders. Reconstruct every pose deterministically from the frame number.
-- Copying exact characters, logos, wording, or artwork from a reference creator. Use broad visual traits and create original assets.
+- Copying exact characters, logos, wording, or artwork from the reference. Recreate the broad visual grammar with original assets.
 
 ## Cross-Runtime Compatibility
 
