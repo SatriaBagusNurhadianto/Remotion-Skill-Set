@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-labelledby="title desc">
+<title id="title">Original blocky 3D game-story style sample</title>
+<desc id="desc">A cinematic vertical blocky game scene with an expressive avatar on a detailed dusk city street, layered homes, storefronts, streetlights, foliage, and a cyan outlined caption.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#18355b"/><stop offset=".45" stop-color="#547da0"/><stop offset=".72" stop-color="#f2a16d"/><stop offset="1" stop-color="#ebbd8b"/></linearGradient>
+ <linearGradient id="road" x2="0" y2="1"><stop stop-color="#354960"/><stop offset="1" stop-color="#172738"/></linearGradient>
+ <linearGradient id="stone" x2="0" y2="1"><stop stop-color="#e2d0b7"/><stop offset="1" stop-color="#8d8b88"/></linearGradient>
+ <linearGradient id="wallA" x2=".8" y2="1"><stop stop-color="#d8b28a"/><stop offset="1" stop-color="#8f695a"/></linearGradient>
+ <linearGradient id="wallB" x2=".9" y2="1"><stop stop-color="#9db4a8"/><stop offset="1" stop-color="#496674"/></linearGradient>
+ <linearGradient id="jacket" x2="0" y2="1"><stop stop-color="#28b9e8"/><stop offset="1" stop-color="#1371b5"/></linearGradient>
+ <linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f6c69d"/><stop offset="1" stop-color="#c98666"/></linearGradient>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#ffdda0"/><stop offset="1" stop-color="#65869a"/></linearGradient>
+ <pattern id="brick" width="84" height="46" patternUnits="userSpaceOnUse"><path d="M0 0h84M0 23h84M42 0v23M0 23v23M84 23v23" fill="none" stroke="#613f3b" stroke-opacity=".24" stroke-width="3"/></pattern>
+ <pattern id="paving" width="124" height="74" patternUnits="userSpaceOnUse"><path d="M0 0h124M0 74h124M62 0v74" fill="none" stroke="#333d49" stroke-opacity=".24" stroke-width="3"/></pattern>
+ <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#071526" flood-opacity=".52"/></filter>
+ <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="24"/></filter>
+</defs>
+<rect width="1080" height="1920" fill="url(#sky)"/>
+<!-- Evening haze and soft lights -->
+<ellipse cx="540" cy="680" rx="510" ry="190" fill="#ffd29a" opacity=".18" filter="url(#glow)"/>
+<circle cx="880" cy="360" r="74" fill="#ffe0a5" opacity=".85"/>
+<g fill="#dbe9ed" opacity=".72"><path d="M146 278q37-52 82-8 37-42 82-4 39 37-6 54H167q-45-8-21-42ZM550 244q34-45 72-6 37-38 75 0 31 36-8 50H563q-40-7-13-44Z"/></g>
+<!-- Far town silhouettes and warm windows -->
+<g fill="#44566a" opacity=".8"><path d="M0 606V470h126v-92h104v238ZM241 606V444h99V350h121v256ZM690 606V423h110V333h110v273ZM911 606V454h75v-88h94v240Z"/></g>
+<g fill="#ffd59a" opacity=".72"><path d="M149 446h26v40h-26zm43 0h25v40h-25zm175-49h28v42h-28zm45 0h26v42h-26zm266 83h26v37h-26zm48 0h24v37h-24zm220-39h24v38h-24zm42 0h23v38h-23z"/></g>
+<!-- Streetside buildings with varied rooflines, framed windows, awnings, pipes, signs, and trim -->
+<path d="M0 455 322 507v602L0 1254Z" fill="url(#wallA)" stroke="#3c3438" stroke-width="14"/>
+<path d="M0 455 322 507v602L0 1254Z" fill="url(#brick)" opacity=".52"/>
+<path d="M0 458 323 510l-13-66L0 390Z" fill="#473c45" stroke="#272936" stroke-width="12"/>
+<path d="M322 507 1080 411v770l-758-72Z" fill="url(#wallB)" stroke="#303c48" stroke-width="15"/>
+<path d="M322 507 1080 411v770l-758-72Z" fill="url(#brick)" opacity=".3"/>
+<path d="M315 512 1080 407v-62L310 446Z" fill="#384553" stroke="#252e3a" stroke-width="12"/>
+<!-- Left storefront, framed window, striped canopy, wall lamp and downpipe -->
+<path d="M31 690 265 724v269L31 951Z" fill="#475664" stroke="#282d36" stroke-width="13"/>
+<path d="M53 714 243 741v207L53 920Z" fill="url(#glass)" stroke="#d8c4a8" stroke-width="15"/>
+<path d="M145 728v207M57 821l184 27" stroke="#384956" stroke-width="9"/>
+<path d="M22 678 274 716l-13 52-248-42Z" fill="#bd5848" stroke="#342e37" stroke-width="10"/>
+<path d="M50 684l37 6-14 54-39-6m98-42 37 6-14 55-38-7m97-42 37 7-14 53-39-6" fill="#f0d69d"/>
+<rect x="50" y="604" width="205" height="55" rx="12" fill="#233449" stroke="#242b36" stroke-width="8"/><text x="153" y="641" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="900" letter-spacing="3" fill="#fff0cd">CORNER SHOP</text>
+<path d="M284 597v343m-13-344h27m-25 344h25" stroke="#bfcec9" stroke-width="13"/><path d="M274 650q-42 3-24 45m52-13q33 6 18 42" fill="none" stroke="#4b5960" stroke-width="7"/>
+<path d="M33 538h79v79H33z" fill="#f2c77c" stroke="#3e3b40" stroke-width="9"/><path d="M72 523v109M20 577h105" stroke="#3e3b40" stroke-width="8"/>
+<!-- Right apartment windows, balcony rails, entry and warm interior light -->
+<g stroke="#303946" stroke-width="12"><path d="M391 574 526 556v190l-135 9Z" fill="url(#glass)"/><path d="M591 548 738 529v185l-147 15Z" fill="url(#glass)"/><path d="M805 517 946 499v180l-141 14Z" fill="url(#glass)"/><path d="M993 492 1060 483v173l-67 7Z" fill="url(#glass)"/></g>
+<g stroke="#465660" stroke-width="8"><path d="M458 565v183m-66-91 132-18M665 538v185m-74-91 147-18M875 509v185m-70-90 141-18"/></g>
+<path d="M365 762 548 744v44l-183 23ZM565 741 761 721v44l-196 22ZM779 718l185-19v43l-185 19Z" fill="#c2b49b" stroke="#3b4147" stroke-width="9"/>
+<path d="M375 815 546 800v128l-171 6Z" fill="#bd7656" stroke="#313b47" stroke-width="12"/><path d="M397 831 526 821v108l-129 5Z" fill="#f1bd76" opacity=".8"/>
+<path d="M591 789h197v16H591zm0 54h197v14H591zm0 54h197v14H591z" fill="#29394b"/>
+<rect x="812" y="731" width="143" height="109" rx="8" fill="#334153" stroke="#29323f" stroke-width="11"/><path d="M833 755h99v66h-99Z" fill="#f2be70"/>
+<!-- Street trees, lamp, curb and receding perspective road -->
+<path d="M0 1195 330 1108v812H0ZM1080 1156 322 1108v812h758Z" fill="url(#stone)" stroke="#373e48" stroke-width="10"/>
+<path d="M0 1241 322 1139v781H0Zm1080-53-758-49v781h758Z" fill="url(#paving)" opacity=".85"/>
+<path d="M330 1106 1080 1182v738H0v-112Z" fill="url(#road)"/>
+<path d="M330 1106 1080 1182M322 1109 0 1217" stroke="#e9d1a7" stroke-width="22"/>
+<path d="M518 1169 505 1268m-27 148-20 115m-31 184-23 205M574 1173l9 99m13 154 12 115m14 168 17 211" stroke="#e6c574" stroke-width="11" stroke-linecap="round" opacity=".9"/>
+<g><path d="M952 532v531" stroke="#303744" stroke-width="19"/><path d="M951 541q0-91 86-90" fill="none" stroke="#303744" stroke-width="18"/><path d="M1019 442h58v29h-58z" fill="#ffe2a1" stroke="#303744" stroke-width="9"/><circle cx="1048" cy="457" r="54" fill="#ffd181" opacity=".22" filter="url(#glow)"/></g>
+<g fill="#78664e" stroke="#353a40" stroke-width="10"><path d="M121 1040 155 780h22l33 260Z"/><path d="M100 868q-52-62-14-118 34-49 85-9 45-66 99-23 47 38-4 103 42 58-18 91-55 29-93-15-45 42-91 4-39-34 36-61Z" fill="#637b65"/><path d="M864 1101 890 889h20l31 220Z"/><path d="M846 966q-36-53 2-88 38-34 74 3 39-46 75-6 30 34-6 76 22 44-17 66-42 21-71-11-37 32-71 4-28-24 14-44Z" fill="#607761"/></g>
+<!-- Main original block-avatar, with shaped hair, layered clothes, pockets, seams, expressive eyes and gesture. -->
+<ellipse cx="552" cy="1534" rx="195" ry="55" fill="#081523" opacity=".48" filter="url(#glow)"/>
+<g filter="url(#shadow)">
+ <path d="M430 1418 404 1667l71 18 43-160 29 1 38 160 72-16-16-262Z" fill="#26344d" stroke="#152337" stroke-width="13"/>
+ <path d="m414 1646 63 12 14 92h-93q-20-17 16-104m153 2 66-15 41 99q4 26-22 27h-80Z" fill="#364b63" stroke="#172535" stroke-width="13"/>
+ <path d="M417 1715h97v31H401q-12-13 16-31m218 0h65q35 19 22 33h-98Z" fill="#1d2938" stroke="#121e2a" stroke-width="9"/>
+ <path d="M406 1214q143-70 287 0l-24 276q-120 60-243 0Z" fill="url(#jacket)" stroke="#142c49" stroke-width="14"/>
+ <path d="m489 1217 58 62 58-62m-56 61v192" fill="none" stroke="#b5e8ee" stroke-width="12"/>
+ <path d="M440 1359h73v62h-73zm132 0h73v62h-73z" fill="#238fc5" stroke="#125184" stroke-width="9"/><path d="M454 1372h44m87 0h44" stroke="#b5e8ee" stroke-width="6"/>
+ <path d="M417 1238 337 1332l30 45 101-58m223-82 79 74-34 43-91-46" fill="#238fca" stroke="#142c49" stroke-width="14"/>
+ <path d="m339 1330-45 54q-4 31 26 28l55-43m273-61 43-43q35-8 37 21l-44 64" fill="url(#skin)" stroke="#583b3b" stroke-width="10"/>
+ <path d="M452 1040q-9-125 94-135 115-9 124 103l-8 103-207 4Z" fill="#3f302d" stroke="#182334" stroke-width="14"/>
+ <path d="M450 1042q-8-42 29-59 44-22 79-3 33-28 72-10 38 19 40 64l-16 55-220 3Z" fill="#493330" stroke="#182334" stroke-width="12"/>
+ <path d="M462 1008q35-31 68-10m40-3q34-29 72 0" fill="none" stroke="#241e24" stroke-width="15" stroke-linecap="round"/>
+ <path d="M459 1034q43-19 79 2v47h-77Zm119 1q38-20 70 3l-6 46h-65Z" fill="#ffe1bd" stroke="#8b5948" stroke-width="9"/>
+ <ellipse cx="500" cy="1055" rx="10" ry="14" fill="#1e2a3b"/><ellipse cx="613" cy="1056" rx="10" ry="14" fill="#1e2a3b"/>
+ <path d="M523 1121q33-26 68 2" fill="none" stroke="#6c3441" stroke-width="11" stroke-linecap="round"/>
+ <path d="M462 1084q20 23 39 2m84 5q21 19 40-4" fill="none" stroke="#c77f68" stroke-width="8" opacity=".7"/>
+</g>
+<!-- Far NPC and subtle narrative point of focus -->
+<g opacity=".87" transform="translate(738 1045) scale(.43)"><path d="m-58 94-12 97m108-97 12 97" stroke="#29364a" stroke-width="24"/><path d="M-64-4Q0-29 64-4l-5 111q-58 25-116 0Z" fill="#8c6572" stroke="#263449" stroke-width="12"/><rect x="-51" y="-106" width="102" height="103" rx="24" fill="#deb38d" stroke="#263449" stroke-width="12"/><path d="M-42-72h30m29 0h25" stroke="#382c31" stroke-width="10"/><circle cx="-25" cy="-45" r="7" fill="#263449"/><circle cx="25" cy="-45" r="7" fill="#263449"/><path d="M-20-22q20 13 40 0" fill="none" stroke="#78464b" stroke-width="7"/></g>
+<!-- Short-form overlay treatment inspired by the reference, with original copy. -->
+<rect x="105" y="103" width="870" height="72" rx="36" fill="#182539" opacity=".93"/><text x="540" y="151" text-anchor="middle" font-family="Arial,sans-serif" font-size="29" font-weight="900" font-style="italic" letter-spacing="1" fill="#fff7e9">KOTA INI BERUBAH SETELAH MATAHARI TERBENAM</text>
+<text x="540" y="1835" text-anchor="middle" font-family="Arial,sans-serif" font-size="70" font-weight="900" letter-spacing="1" fill="#58baff" stroke="#071526" stroke-width="18" stroke-linejoin="round" paint-order="stroke">KOK SEMUA DIAM?</text>
+<text x="540" y="1835" text-anchor="middle" font-family="Arial,sans-serif" font-size="70" font-weight="900" letter-spacing="1" fill="#58baff">KOK SEMUA DIAM?</text>
+</svg>

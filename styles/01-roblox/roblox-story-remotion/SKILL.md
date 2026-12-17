@@ -13,6 +13,8 @@ The analyzed reference is an 85.55-second, 1080×1920, 30 fps H.264/AAC short: R
 
 Three.js creates the geometry, materials, lighting, camera, and character/environment motion. Remotion controls the frame-by-frame scene state, edit timeline, sound, captions, preview, and final render. Avoid relying on uncontrolled real-time simulation: the same frame must produce the same scene state on every render.
 
+Reference artwork: [original Roblox-style scene sample](assets/style-sample.svg). It demonstrates the broad blocky 3D visual direction with an original character and environment, rather than reproducing a frame from the analyzed video.
+
 ## When to Use
 
 - Creating a narrated Roblox-like or stylized 3D game story for Shorts, Reels, or TikTok.

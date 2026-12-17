@@ -10,6 +10,9 @@ Create vertical narrated game-story videos using Three.js or React Three Fiber f
 
 - Skill: [roblox-story-remotion](styles/01-roblox/roblox-story-remotion/SKILL.md)
 - Reference: analyzed Indonesian Roblox-like gaming short (1080x1920, 30 fps)
+- Original style sample: [view SVG](styles/01-roblox/roblox-story-remotion/assets/style-sample.svg)
+
+![Original blocky 3D game-style sample showing a dusk city street, detailed buildings, and expressive avatars](styles/01-roblox/roblox-story-remotion/assets/style-sample.svg)
 
 ### Style 2: Bold ink cartoon story
 
