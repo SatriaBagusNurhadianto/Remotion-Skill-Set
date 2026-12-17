@@ -11,12 +11,14 @@ Create vertical narrated game-story videos using Three.js or React Three Fiber f
 - Skill: [roblox-story-remotion](styles/01-roblox/roblox-story-remotion/SKILL.md)
 - Reference: analyzed Indonesian Roblox-like gaming short (1080x1920, 30 fps)
 
-### Style 2: Illustrated workplace story
+### Style 2: Bold ink cartoon story
 
-Create vertical workplace mysteries or comedies with expressive outlined cartoon characters, richly staged office/factory environments, and clear question, clue, reaction, and reveal graphics.
+A flexible illustrated story language with expressive outlined characters, pose-based animation, richly layered environments, and optional graphic captions or callouts. It can support any story setting or genre.
 
-- Skill: [illustrated-workplace-story](styles/02-illustrated-workplace/illustrated-workplace-story/SKILL.md)
-- Reference: analyzed Indonesian workplace-story short (1080x1920, ~29.97 fps)
+- Skill: [bold-ink-cartoon-story](styles/02-bold-ink-cartoon/bold-ink-cartoon-story/SKILL.md)
+- Original style sample: [view SVG](styles/02-bold-ink-cartoon/bold-ink-cartoon-story/assets/style-sample.svg)
+
+![Three original scenes showing the bold ink cartoon style across city, jungle, and space settings](styles/02-bold-ink-cartoon/bold-ink-cartoon-story/assets/style-sample.svg)
 
 ## Add a style
 
@@ -36,6 +38,6 @@ Claude Code and Gemini CLI support `~/.agents/skills/` as a shared cross-runtime
 
 Style 1 was based on an 85.55-second, 1080x1920, 30 fps video with stylized blocky 3D scenes, Indonesian narration, story-driven cuts, and bold blue/cyan captions with a heavy black outline.
 
-Style 2 was based on a 70.37-second, 1080x1920, approximately 29.97 fps video with outlined cartoon characters in detailed industrial settings, guessing/clue labels, and expressive reaction words.
+Style 2 was based on a 70.37-second, 1080x1920, approximately 29.97 fps illustrated video with bold outlined characters, expressive reactions, graphic overlays, and detailed environments. The style is separated from the reference's specific workplace setting.
 
-These skills capture broad production traits and guide creation of original content; the repository does not package or reproduce either reference video's media.
+The sample artwork for Style 2 is original and demonstrates the drawing language across three settings. The repository does not package or reproduce either reference video's frames or other media.
